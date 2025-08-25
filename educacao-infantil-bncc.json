@@ -1,0 +1,354 @@
+{
+    "educacao_infantil": {
+        "direitos_de_aprendizagem": [
+            {
+                "id": "conviver",
+                "titulo": "Conviver",
+                "descricao": "Conviver com outras crianças e adultos, em pequenos e grandes grupos, utilizando diferentes linguagens, ampliando o conhecimento de si e do outro, o respeito em relação à cultura e às diferenças entre as pessoas."
+            },
+            {
+                "id": "brincar",
+                "titulo": "Brincar",
+                "descricao": "Brincar cotidianamente de diversas formas, em diferentes espaços e tempos, com diferentes parceiros (crianças e adultos), ampliando e diversificando seu acesso a produções culturais, seus conhecimentos, sua imaginação, sua criatividade, suas experiências emocionais, corporais, sensoriais, expressivas, cognitivas, sociais e relacionais."
+            },
+            {
+                "id": "participar",
+                "titulo": "Participar",
+                "descricao": "Participar ativamente, com adultos e outras crianças, tanto do planejamento da gestão da escola e das atividades propostas pelo educador quanto da realização das atividades da vida cotidiana, tais como a escolha das brincadeiras, dos materiais e dos ambientes, desenvolvendo diferentes linguagens e elaborando conhecimentos, decidindo e se posicionando."
+            },
+            {
+                "id": "explorar",
+                "titulo": "Explorar",
+                "descricao": "Explorar movimentos, gestos, sons, formas, texturas, cores, palavras, emoções, transformações, relacionamentos, histórias, objetos, elementos da natureza, na escola e fora dela, ampliando seus saberes sobre a cultura, em suas diversas modalidades: as artes, a escrita, a ciência e a tecnologia."
+            },
+            {
+                "id": "expressar",
+                "titulo": "Expressar",
+                "descricao": "Expressar, como sujeito dialógico, criativo e sensível, suas necessidades, emoções, sentimentos, dúvidas, hipóteses, descobertas, opiniões, questionamentos, por meio de diferentes linguagens."
+            },
+            {
+                "id": "conhecer_se",
+                "titulo": "Conhecer-se",
+                "descricao": "Conhecer-se e construir sua identidade pessoal, social e cultural, constituindo uma imagem positiva de si e de seus grupos de pertencimento, nas diversas experiências de cuidados, interações, brincadeiras e linguagens vivenciadas na instituição escolar e em seu contexto familiar e comunitário."
+            }
+        ],
+        "campos_experiencias": [
+            {
+                "nome": "O eu, o outro e o nós",
+                "codigo": "EO",
+                "objetivos": {
+                    "bebes": [
+                        {
+                            "codigo": "EI01EO01",
+                            "descricao": "Perceber que suas ações têm efeitos nas outras crianças e nos adultos."
+                        },
+                        {
+                            "codigo": "EI01EO02",
+                            "descricao": "Perceber possibilidades e limites do seu corpo nas brincadeiras."
+                        },
+                        {
+                            "codigo": "EI01EO03",
+                            "descricao": "Interagir com crianças da mesma faixa etária e com adultos ao explorar espaços e brinquedos."
+                        }
+                    ],
+                    "criancas_bem_pequenas": [
+                        {
+                            "codigo": "EI02EO01",
+                            "descricao": "Demonstrar atitudes de cuidado e solidariedade na interação com crianças e adultos."
+                        },
+                        {
+                            "codigo": "EI02EO02",
+                            "descricao": "Confiar em sua própria imagem, atuando com segurança no grupo."
+                        },
+                        {
+                            "codigo": "EI02EO03",
+                            "descricao": "Compartilhar objetos e espaços."
+                        },
+                        {
+                            "codigo": "EI02EO05",
+                            "descricao": "Comunicar necessidades, desejos e sentimentos em diferentes situações."
+                        },
+                        {
+                            "codigo": "EI02EO06",
+                            "descricao": "Expressar suas preferências pessoais em relação a atividades, objetos e brinquedos."
+                        },
+                        {
+                            "codigo": "EI02EO07",
+                            "descricao": "Respeitar regras simples de convívio social."
+                        }
+                    ],
+                    "criancas_pequenas": [
+                        {
+                            "codigo": "EI03EO01",
+                            "descricao": "Demonstrar empatia percebendo que as pessoas têm sentimentos, necessidades e modos de agir diferentes."
+                        },
+                        {
+                            "codigo": "EI03EO02",
+                            "descricao": "Agir de forma independente, com confiança em suas capacidades."
+                        },
+                        {
+                            "codigo": "EI03EO04",
+                            "descricao": "Comunicar ideias e sentimentos com clareza, respeitando os outros."
+                        },
+                        {
+                            "codigo": "EI03EO05",
+                            "descricao": "Valorizar características de seu corpo e respeitar as dos outros."
+                        },
+                        {
+                            "codigo": "EI03EO06",
+                            "descricao": "Resolver conflitos cotidianos de forma dialogada."
+                        },
+                        {
+                            "codigo": "EI03EO07",
+                            "descricao": "Respeitar a diversidade de pessoas, culturas e modos de vida."
+                        },
+                        {
+                            "codigo": "EI03EO08",
+                            "descricao": "Conhecer e valorizar sua história pessoal e cultural."
+                        }
+                    ]
+                }
+            },
+            {
+                "nome": "Corpo, gestos e movimentos",
+                "codigo": "CG",
+                "objetivos": {
+                    "bebes": [
+                        {
+                            "codigo": "EI01CG01",
+                            "descricao": "Movimentar partes do corpo para exprimir emoções, necessidades e desejos."
+                        },
+                        {
+                            "codigo": "EI01CG02",
+                            "descricao": "Experimentar possibilidades corporais em brincadeiras."
+                        },
+                        {
+                            "codigo": "EI01CG03",
+                            "descricao": "Imitar gestos e movimentos de outras pessoas."
+                        },
+                        {
+                            "codigo": "EI01CG04",
+                            "descricao": "Participar do cuidado do próprio corpo para promover o bem-estar."
+                        }
+                    ],
+                    "criancas_bem_pequenas": [
+                        {
+                            "codigo": "EI02CG01",
+                            "descricao": "Apropriar-se de gestos e movimentos da cultura nos jogos e cuidados pessoais."
+                        },
+                        {
+                            "codigo": "EI02CG03",
+                            "descricao": "Explorar deslocamentos (pular, correr, dançar) com autonomia e coordenação."
+                        },
+                        {
+                            "codigo": "EI02CG04",
+                            "descricao": "Demonstrar independência nos cuidados com o corpo."
+                        },
+                        {
+                            "codigo": "EI02CG05",
+                            "descricao": "Desenvolver habilidades manuais em atividades de desenhar, pintar, montar, amassar."
+                        }
+                    ],
+                    "criancas_pequenas": [
+                        {
+                            "codigo": "EI03CG01",
+                            "descricao": "Criar formas expressivas com o corpo (dança, teatro, música, brincadeiras)."
+                        },
+                        {
+                            "codigo": "EI03CG02",
+                            "descricao": "Demonstrar controle e adequação do corpo em jogos e apresentações."
+                        },
+                        {
+                            "codigo": "EI03CG03",
+                            "descricao": "Criar movimentos, gestos, olhares e mímicas em atividades."
+                        },
+                        {
+                            "codigo": "EI03CG04",
+                            "descricao": "Adotar hábitos de autocuidado (higiene, alimentação, conforto, aparência)."
+                        },
+                        {
+                            "codigo": "EI03CG05",
+                            "descricao": "Coordenar habilidades manuais conforme interesse e necessidade."
+                        }
+                    ]
+                }
+            },
+            {
+                "nome": "Traços, sons, cores e formas",
+                "codigo": "TS",
+                "objetivos": {
+                    "bebes": [
+                        {
+                            "codigo": "EI01TS01",
+                            "descricao": "Explorar sons produzidos com o corpo e objetos."
+                        },
+                        {
+                            "codigo": "EI01TS02",
+                            "descricao": "Fazer marcas gráficas usando instrumentos riscantes e tintas."
+                        },
+                        {
+                            "codigo": "EI01TS03",
+                            "descricao": "Explorar fontes sonoras para acompanhar cantigas e brincadeiras."
+                        }
+                    ],
+                    "criancas_bem_pequenas": [
+                        {
+                            "codigo": "EI02TS01",
+                            "descricao": "Criar sons com materiais e instrumentos musicais em ritmos variados."
+                        },
+                        {
+                            "codigo": "EI02TS02",
+                            "descricao": "Explorar cores, texturas e formas em diferentes materiais (argila, massa, papel)."
+                        },
+                        {
+                            "codigo": "EI02TS04",
+                            "descricao": "Registrar suas criações por meio de desenhos, pinturas ou esculturas."
+                        },
+                        {
+                            "codigo": "EI02TS05",
+                            "descricao": "Produzir instrumentos com materiais recicláveis e experimentar sons."
+                        }
+                    ],
+                    "criancas_pequenas": [
+                        {
+                            "codigo": "EI03TS01",
+                            "descricao": "Utilizar sons em brincadeiras de faz de conta, encenações e criações musicais."
+                        },
+                        {
+                            "codigo": "EI03TS04",
+                            "descricao": "Reconhecer e representar diferentes formas geométricas (triângulo, quadrado, círculo)."
+                        },
+                        {
+                            "codigo": "EI03TS05",
+                            "descricao": "Apreciar e produzir sons musicais com instrumentos."
+                        }
+                    ]
+                }
+            },
+            {
+                "nome": "Escuta, fala, pensamento e imaginação",
+                "codigo": "EF",
+                "objetivos": {
+                    "bebes": [
+                        {
+                            "codigo": "EI01EF01",
+                            "descricao": "Reconhecer quando é chamado pelo nome e identificar pessoas próximas."
+                        },
+                        {
+                            "codigo": "EI01EF05",
+                            "descricao": "Imitar variações de entonação e gestos realizados pelos adultos ao ler histórias e cantar."
+                        },
+                        {
+                            "codigo": "EI01EF06",
+                            "descricao": "Comunicar-se com outras pessoas usando movimentos, gestos, balbucios, fala e outras formas de expressão."
+                        }
+                    ],
+                    "criancas_bem_pequenas": [
+                        {
+                            "codigo": "EI02EF01",
+                            "descricao": "Dialogar expressando desejos, necessidades, sentimentos e opiniões."
+                        },
+                        {
+                            "codigo": "EI02EF02",
+                            "descricao": "Identificar e criar sons; reconhecer rimas e aliterações."
+                        },
+                        {
+                            "codigo": "EI02EF03",
+                            "descricao": "Demonstrar atenção ao ouvir histórias e diferenciar escrita de ilustração."
+                        },
+                        {
+                            "codigo": "EI02EF04",
+                            "descricao": "Formular e responder perguntas em conversas."
+                        },
+                        {
+                            "codigo": "EI02EF05",
+                            "descricao": "Relatar experiências, fatos e histórias ouvidas."
+                        },
+                        {
+                            "codigo": "EI02EF06",
+                            "descricao": "Criar e contar histórias oralmente, com base em imagens ou temas sugeridos."
+                        }
+                    ],
+                    "criancas_pequenas": [
+                        {
+                            "codigo": "EI03EF01",
+                            "descricao": "Recontar histórias ouvidas, usando linguagem própria."
+                        },
+                        {
+                            "codigo": "EI03EF02",
+                            "descricao": "Usar a linguagem oral para organizar pensamento e imaginação em diferentes contextos."
+                        },
+                        {
+                            "codigo": "EI03EF04",
+                            "descricao": "Planejar coletivamente e realizar recontos, encenações ou apresentações de histórias."
+                        },
+                        {
+                            "codigo": "EI03EF06",
+                            "descricao": "Produzir suas próprias histórias orais e escritas (escrita espontânea) em situações com função social."
+                        },
+                        {
+                            "codigo": "EI03EF07",
+                            "descricao": "Levantar hipóteses sobre gêneros e suportes textuais em práticas de leitura e escrita."
+                        }
+                    ]
+                }
+            },
+            {
+                "nome": "Espaços, tempos, quantidades, relações e transformações",
+                "codigo": "ET",
+                "objetivos": {
+                    "bebes": [
+                        {
+                            "codigo": "EI01ET01",
+                            "descricao": "Explorar propriedades de objetos e materiais (odor, cor, sabor, temperatura)."
+                        },
+                        {
+                            "codigo": "EI01ET04",
+                            "descricao": "Explorar ambientes por meio de deslocamentos."
+                        },
+                        {
+                            "codigo": "EI01ET05",
+                            "descricao": "Vivenciar ritmos e fluxos (balanço, escorregador, dança)."
+                        }
+                    ],
+                    "criancas_bem_pequenas": [
+                        {
+                            "codigo": "EI02ET02",
+                            "descricao": "Observar, relatar e descrever fenômenos naturais (chuva, vento, luz)."
+                        },
+                        {
+                            "codigo": "EI02ET06",
+                            "descricao": "Usar conceitos temporais (antes, depois, hoje, amanhã, rápido, lento)."
+                        },
+                        {
+                            "codigo": "EI02ET07",
+                            "descricao": "Contar oralmente objetos, pessoas ou elementos do ambiente."
+                        }
+                    ],
+                    "criancas_pequenas": [
+                        {
+                            "codigo": "EI03ET07",
+                            "descricao": "Relacionar números às quantidades e compreender sequência."
+                        },
+                        {
+                            "codigo": "EI03ET08",
+                            "descricao": "Expressar medidas (peso, altura, volume) em atividades cotidianas."
+                        },
+                        {
+                            "codigo": "EI03ET09",
+                            "descricao": "Registrar números em sequência em diferentes contextos."
+                        },
+                        {
+                            "codigo": "EI03ET10",
+                            "descricao": "Contar e classificar quantidades de elementos diversos."
+                        },
+                        {
+                            "codigo": "EI03ET11",
+                            "descricao": "Desenvolver noções de tempo (ontem, hoje, amanhã; rápido, devagar)."
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}
